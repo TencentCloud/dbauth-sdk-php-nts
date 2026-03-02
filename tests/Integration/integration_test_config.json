@@ -1,0 +1,21 @@
+{
+  "credentials": {
+    "validAccessKeyId": "TENCENTCLOUD_SECRET_ID",
+    "validAccessKeySecret": "TENCENTCLOUD_SECRET_KEY"
+  },
+  "database": {
+    "instance_id": "cdb-test123",
+    "region": "ap-guangzhou",
+    "user": "test_dbauth"
+  },
+  "test_scenarios": {
+    "invalid_ak_sk": {
+      "validAccessKeyId": "TENCENTCLOUD_SECRET_ID",
+      "validAccessKeySecret": "TENCENTCLOUD_SECRET_KEY"
+    }
+  },
+  "cache": {
+    "ttl": 300,
+    "enable": true
+  }
+}

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package dataflow;
+
+option go_package = "./pb";
+option java_package = "com.tencentcloud.dbauth.pb";
+
+message AuthTokenInfo {
+    uint64 appId = 1;
+    uint64 uin = 2;
+    uint64 ownerUin = 3;
+    string reqId = 4;
+    string instanceId = 5;
+    string region = 6;
+    string username = 7;
+    string password = 8;
+    uint64 createTime = 9;
+    string extraInfo = 10;
+    uint64 tokenType = 11;
+    uint64 randNum = 12;
+}
